@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magia & Sabores: Meu Cantinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-flowers"></div>
+
+    <header>
+        <div class="perfil-container">
+            <img src="https://i.pinimg.com/originals/81/4c/83/814c83307775276332ec137119e75924.jpg" alt="Avatar Anime Menino" class="avatar-anime">
+            <div class="boas-vindas">
+                <h1>Bem-vindo ao Meu Mundo!</h1>
+                <p>Onde o cheiro de bolo encontra a magia de Hogwarts.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <article class="post">
+            <div class="categoria-tag">Confeitaria</div>
+            <h2>🍰 O Segredo do Bolo Perfeito</h2>
+            <p>Fazer bolos é como alquimia: misturar ingredientes simples para criar algo extraordinário. Meu truque favorito? Muita cobertura e paciência!</p>
+            <div class="container-imagem">
+                <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed2bb4?w=600" alt="Bolo decorado" class="imagem-post">
+            </div>
+            
+            <div class="botoes-acao">
+                <button class="btn-interativo btn-curtir" onclick="gerenciarCurtida(this)">
+                    ❤️ <span class="contagem">0</span>
+                </button>
+                <button class="btn-interativo btn-compartilhar" onclick="compartilhar('Receita de Bolo!')">
+                    🔗 Compartilhar
+                </button>
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="categoria-tag">Leitura Terapêutica</div>
+            <h2>⚡ Por que Harry Potter é meu refúgio?</h2>
+            <p>Ler é terapêutico. Abrir as páginas de <em>Harry Potter</em> é como voltar para casa. A coragem de Harry e a sabedoria de Dumbledore me ajudam a enfrentar o mundo real.</p>
+            <div class="container-imagem">
+                <img src="https://images.unsplash.com/photo-1626618012641-bfbca5a31239?w=600" alt="Livro Harry Potter e óculos" class="imagem-post">
+            </div>
+            
+            <div class="botoes-acao">
+                <button class="btn-interativo btn-curtir" onclick="gerenciarCurtida(this)">
+                    ❤️ <span class="contagem">0</span>
+                </button>
+                <button class="btn-interativo btn-compartilhar" onclick="compartilhar('A Magia da Leitura!')">
+                    🔗 Compartilhar
+                </button>
+            </div>
+        </article>
+
+        <section class="comentarios-container">
+            <h3>💬 Deixe seu comentário:</h3>
+            <div class="input-grupo">
+                <input type="text" id="input-comentario" placeholder="O que você achou?">
+                <button onclick="adicionarComentario()">Enviar</button>
+            </div>
+            <ul id="lista-comentarios">
+                </ul>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

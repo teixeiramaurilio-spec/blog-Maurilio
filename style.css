@@ -1,0 +1,147 @@
+/* Configurações de Fundo */
+body {
+    background-color: #ffc1e3; /* Rosa Pastel */
+    margin: 0;
+    font-family: 'Comic Sans MS', 'Segoe UI', sans-serif;
+    color: #444;
+}
+
+/* Criando as Flores Azuis no Fundo */
+.background-flowers {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: -1;
+    opacity: 0.4;
+    background-image: 
+        radial-gradient(circle, #3498db 20%, transparent 20%),
+        radial-gradient(circle, #3498db 20%, transparent 20%);
+    background-position: 0 0, 50px 50px;
+    background-size: 100px 100px;
+    animation: moverFundo 20s linear infinite;
+}
+
+@keyframes moverFundo {
+    from { background-position: 0 0, 50px 50px; }
+    to { background-position: 500px 500px, 550px 550px; }
+}
+
+header {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-bottom: 5px solid #3498db;
+    animation: entradaBaixo 1s ease-out;
+}
+
+.perfil-container {
+    display: flex;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.avatar-anime {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid #3498db;
+    transition: transform 0.3s;
+}
+
+.avatar-anime:hover {
+    transform: rotate(15deg) scale(1.1);
+}
+
+.container {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+/* Estilo dos Posts */
+.post {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 0 rgba(52, 152, 219, 0.2);
+    animation: popIn 0.8s ease-out;
+}
+
+.categoria-tag {
+    background: #3498db;
+    color: white;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+}
+
+.imagem-post {
+    width: 100%;
+    border-radius: 15px;
+    margin: 15px 0;
+    transition: 0.5s;
+}
+
+.imagem-post:hover {
+    filter: sepia(30%);
+    transform: scale(1.02);
+}
+
+/* Botões Interativos */
+.botoes-acao {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-interativo {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-curtir {
+    background: #ff5e7e;
+    color: white;
+}
+
+.btn-curtir:hover { transform: scale(1.1); }
+
+.btn-compartilhar {
+    background: #3498db;
+    color: white;
+}
+
+/* Comentários */
+.comentarios-container {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.input-grupo {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #3498db;
+    border-radius: 10px;
+}
+
+ul { list-style: none; padding: 0; }
+li {
+    background: #f0f8ff;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border-left: 4px solid #3498db;
+    animation: fadeSide 0.5s ease;
+}
